@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Plantilla y Jugadores Históricos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+    
+    body {
+        background-color:white;
+        font-family: Arial,sans-serif;
+    }
+
+    #titulo-principal {
+        font-size: 55px;
+        font-family: Verdana;
+        margin: 0;
+        font-weight: bold;
+    }
+
+    #subtitulo-principal {
+        font-size: 22px;
+        color: orange;
+        margin-top: 10px;
+    }
+
+    #tema {
+        text-align: center;
+        color: orange;
+        font-size:30px;
+        text-shadow: 2px 2px 2px black;
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+
+    #legal-title {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+
+    #legal-1 {
+        color: white;
+        font-size:13px;
+        position: absolute;
+        bottom:-991%;
+        left: 35%
+    }
+
+    #legal-2 {
+        color: white;
+        font-size:13px;
+        position: absolute;
+        bottom:-995%;
+        left: 40%
+    }
+
+    #legal-3 {
+        color: white;
+        font-size:13px;
+        position: absolute;
+        bottom:-1003%;
+        left: 27.5%
+    }
+
+    #legal-4 {
+        color: white;
+        font-size:13px;
+        position: absolute;
+        bottom:-1007%;
+        left: 27%
+    }
+
+    #pie{
+        background-color: #b72eda;
+        width: 100%;
+        padding: 25px;
+        text-align: center;
+        color: white;
+    }
+
+    #pie p {
+        margin: 5px 0;
+        font-size: 13px;
+    }
+
+    #índice {
+        font-size:20px;
+        font-weight: bold;
+        margin-left: 44px
+    }
+
+    .logo {
+    width: 60px;
+    display: block;
+    margin: 0 auto 10px auto; 
+    position: static;}
+
+    .titulos {
+        font-size:20px;
+        font-weight: bold;
+        margin-top: 30px;
+    }
+    .inter-centro, #tema{
+        
+        text-align: center;
+    }
+
+    .cuadro {
+        
+        background-color:blue;
+    }
+
+    .letra {
+        
+        color:white;
+    }
+
+    .celda {
+        
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .titulos {
+        
+        font-size:20px;
+        text-align: center;
+    }
+
+    .temas-sitio {
+        color: blue;
+        font-size:18px
+    }
+
+    .estadisticas {
+        color: Blue;
+    }
+
+    .tachado {
+        /* Esta opción será temporal hasta crear e incluir todas las páginas*/
+        text-decoration: line-through;
+        color:blue
+    }
+
+    header {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border: 8px outset black;
+    position: relative;}
+    
+    section a:hover,
+    aside a:hover,
+    footer a:hover {
+        background-color: orange;
+        color: white;
+        text-decoration: none;
+    }
+    
+    nav {
+        text-align: center;
+        padding: 20px;
+        background-color: orange;
+        margin-bottom: 20px;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0px;
+        margin: 0px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    nav ul li a {
+        color:white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav ul li a:hover{
+        color:blue;
+    }
+
+    nav ul li a:active {
+        color:purple;
+    }
+
+    ul.temas-sitio, ol.temas-sitio {
+        margin-left: 30px;
+    }
+
+    aside {
+        padding: 20px;
+    }
+
+    .estadisticas {
+        color: Blue;
+    }
+
+    table {
+        border-collapse: collapse; 
+        width: 75%;
+        margin: 0 auto;
+    }
+    
+    table, th, td {
+        border: 1px solid black; 
+    }
+    
+    th, td {
+        padding: 8px; 
+        text-align: left;
+        text-align: center; 
+        vertical-align: middle;}
+
+    </style>
+</head>
+<body>
+    <header id="in">
+        <img src="logo-realmadrid.png" alt="Escudo del Real Madrid" width="60" , class="logo">
+        <h1 id="titulo-principal">Mundo Real</h1>
+        <p id="subtitulo-principal"><strong>Un rincón para la historia, los jugadores y las curiosidades del Real Madrid.</strong></p>
+    </header>
+
+    <section>
+    <nav>
+    <ul class="temas-sitio" >
+        <li><a href="Página 4 -Historia del club-.html">Historia del club</a></li>
+        <li><a href="Página 2 -Plantilla y Jugadores Históricos-.html">Plantilla y jugadores históricos</a></li>
+        <li><a href="Página 5 -Goles Memorables-.html">Goles memorables</a></li>
+        <li><a href= "Página 3 -Galería-.html">Galería</a></li>
+    </ul>
+    </nav>
+
+</section>
+
+<section>
+    
+    <ul class="temas-sitio" >
+        <li><a href="index.html"><strong>Volver a la Página Principal</a></strong></li> 
+    </ul>
+    
+    <h3 id="índice">Índice del artículo</h3>
+    <ol class="temas-sitio" >
+
+        <li><a href="#plantilla">Plantilla Actual del Real Madrid</a></li>
+
+        <li><a href="#histórico">Jugadores Históricos del Real Madrid</a></li>
+
+        <li><a href="#estad">Estadisticas historicas del Real Madrid</a></li>
+
+    </ol>
+
+
+    
+</section>
+
+<section>
+
+    <h2 id="tema">Plantilla y Jugadores Históricos</h2>
+    
+    <p class="titulos"; id="plantilla"><strong>Plantilla Actual del Real Madrid</strong><p>
+        
+        <table>
+        <thead>
+            <tr class= "cuadro">
+               <th class= "letra">Jugador</th>
+               
+               <th class= "letra">Dorsal</th>
+               
+               <th class= "letra">Posición</th>
+               
+               <th class= "letra">Nacionalidad</th>
+
+               <th class= "letra">Foto</th>
+                
+            </tr>
+        </thead>
+        <tbody class="celda">
+            <tr>
+                <td>Thibaut Courtois</td>
+                <td>1</td>
+                <td>Portero</td>
+                <td>Bélgica</td>
+                <td><img src="1-Courtois.webp" alt="Thibaut Courtois" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Andriy Lunin</td>
+                <td>13</td>
+                <td>Portero</td>
+                <td>Ucrania</td>
+                <td><img src="2-Lunin.webp" alt="Andriy Lunin" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Dean Huijsen</td>
+                <td>24</td>
+                <td>Defensa central</td>
+                <td>España y Paises Bajos</td>
+                <td><img src="3-Huijsen.png" alt="Dean Huijsen" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Éder Militão</td>
+                <td>3</td>
+                <td>Defensa central</td>
+                <td>Brasil y España</td>
+                <td><img src="4-Militao.webp" alt="Éder Militão" style="width:160px"></td>
+            </tr>
+
+            <tr>
+                <td>Raúl Asencio</td>
+                <td>17</td>
+                <td>Defensa central</td>
+                <td>España</td>
+                <td><img src="5-Asencio.webp" alt="Raúl Asencio" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Antonio Rüdiger</td>
+                <td>22</td>
+                <td>Defensa central</td>
+                <td>Alemania y Sierra Leona</td>
+                <td><img src="6-Rüdiger.webp" alt="Antonio Rüdiger" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>David Alaba</td>
+                <td>4</td>
+                <td>Defensa central</td>
+                <td>Austria</td>
+                <td><img src="7-Alaba.png" alt="David Alaba" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Álvaro Carreras</td>
+                <td>18</td>
+                <td>Lateral izquierdo</td>
+                <td>España</td>
+                <td><img src="8-Carreras.png" alt="Álvaro Carreras" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Fran García</td>
+                <td>20</td>
+                <td>Lateral izquierdo</td>
+                <td>España</td>
+                <td><img src="9-Fran García.png" alt="Fran García" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Ferland Mendy</td>
+                <td>23</td>
+                <td>Lateral izquierdo</td>
+                <td>Francia y Senegal</td>
+                <td><img src="10-Mendy.png" alt="Ferland Mendy" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Trent Alenxander-Arnold</td>
+                <td>12</td>
+                <td>Lateral derecho</td>
+                <td>Inglaterra</td>
+                <td><img src="11-Trent.png" alt="Trent Alenxander-Arnold" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Daniel Carvajal</td>
+                <td>2</td>
+                <td>Lateral derecho</td>
+                <td>España</td>
+                <td><img src="12-Carvajal.png" alt="Trent Alenxander-Arnold" style="width:160px"></td>
+            </tr>
+
+            <tr>
+                <td>Aurélien Tchouaméni</td>
+                <td>14</td>
+                <td>Pivote</td>
+                <td>Francia y Camerún</td>
+                <td><img src="13-Tchouameni.webp" alt="Aurélien Tchouaméni" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Federico Valverde</td>
+                <td>8</td>
+                <td>Mediocentro</td>
+                <td>Uruguay y España</td>
+                <td><img src="14-Valverde.webp" alt="Federico Valverde" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Eduardo Camavinga</td>
+                <td>6</td>
+                <td>Mediocentro</td>
+                <td>Francia y RD del Congo</td>
+                <td><img src="15-Camavinga.png" alt="Eduardo Camavinga" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Dani Ceballos</td>
+                <td>19</td>
+                <td>Mediocentro</td>
+                <td>España</td>
+                <td><img src="16-Ceballos.png" alt="Dani Ceballo" style="width:160px"></td>
+            </tr>
+
+            <tr>
+                <td>Jude Bellingham</td>
+                <td>5</td>
+                <td>Mediocentro ofensivo</td>
+                <td>Inglaterra e Irlanda</td>
+                <td><img src="17-Bellingham.webp" alt="Jude Bellingham" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Arda Güler</td>
+                <td>15</td>
+                <td>Mediocentro ofensivo</td>
+                <td>Turquía</td>
+                <td><img src="18-Güler.webp" alt="Arda Güler" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Vinicius Junior</td>
+                <td>7</td>
+                <td>Extremo izquierdo</td>
+                <td>Brasil y España</td>
+                <td><img src="19-Vini.webp" alt="Vinicius Junior" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Rodrygo</td>
+                <td>11</td>
+                <td>Extremo derecho</td>
+                <td>Brasil y España</td>
+                <td><img src="20-Rodrygo.webp" alt="Rodrygo" style="width:160px"></td>
+            </tr>
+
+            <tr>
+                <td>Franco Mastantuono</td>
+                <td>30</td>
+                <td>Extremo derecho</td>
+                <td>Argentina e Italia</td>
+                <td><img src="21-Mastantuono.webp" alt="Franco Mastantuono" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Brahim Díaz</td>
+                <td>21</td>
+                <td>Extremo derecho</td>
+                <td>Marruecos y España </td>
+                <td><img src="22-Brahim.png" alt="Brahim Díaz" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Kylian Mbappé</td>
+                <td>10</td>
+                <td>Delantero centro</td>
+                <td>Francia y Camerún</td>
+                <td><img src="23-Mbappé.webp" alt="Kylian Mbappé" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Endrick</td>
+                <td>9</td>
+                <td>Delantero centro</td>
+                <td>Brasil</td>
+                <td><img src="24-Endrick.webp" alt="Endrick" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Gonzalo García</td>
+                <td>16</td>
+                <td>Delantero centro</td>
+                <td>España</td>
+                <td><img src="25-Gonzalo García.png" alt="Gonzalo García" style="width:160px"></td>
+
+            </tr>
+
+        </tbody>
+            
+        
+    </table>
+
+</section>
+
+
+<section>
+    <p class="titulos"; id="histórico"><strong>Jugadores Históricos del Real Madrid</strong></font-size:75px><p>
+        <table>
+        <thead>
+            <tr class= "cuadro">
+               <th class= "letra">Jugador</th>
+               
+               <th class= "letra">Dorsal icónico</th>
+               
+               <th class= "letra">Posición</th>
+               
+               <th class= "letra">Nacionalidad</th>
+               
+               <th class= "letra">Periodo en el club</th>
+
+               <th class= "letra">Foto</th>
+            </tr>
+        </thead>
+        <tbody class="celda">
+            <tr>
+                <td>Cristiano Ronaldo</td>
+                <td>7</td>
+                <td>Delantero</td>
+                <td>Portugal</td>
+                <td>2009-2018</td>
+                <td><img src="26-Cristiano Ronaldo.png" alt="Cristiano Ronaldo" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Alfredo Di Stéfano</td>
+                <td>9</td>
+                <td>Delantero centro</td>
+                <td>Argentina y España</td>
+                <td>1953-1964</td>
+                <td><img src="27-Di Stéfano.png" alt="Alfredo Di Stéfano" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Ferenc Púskas</td>
+                <td>10</td>
+                <td>Delantero</td>
+                <td>Hungría y España</td>
+                <td>1958-1966</td>
+                <td><img src="28-Puskás.png" alt="Ferenc Púskas" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Zinedine Zidane</td>
+                <td>5</td>
+                <td>Mediocentro ofensivo</td>
+                <td>Francia y Argelia</td>
+                <td>2001-2006</td>
+                <td><img src="29-Zidane.png" alt="Zinedine Zidane" style="width:160px"></td>
+            </tr>
+
+            <tr>
+                <td>Luka Modrić</td>
+                <td>10</td>
+                <td>Mediocentro ofensivo</td>
+                <td>Croacia</td>
+                <td>2012-2025</td>
+                <td><img src="30-Modrić.webp" alt="Luka Modrić" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Toni Kroos</td>
+                <td>8</td>
+                <td>Mediocentro</td>
+                <td>Alemania</td>
+                <td>2014-2024</td>
+                <td><img src="31-Kroos.png" alt="Toni Kroos" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Iker Casillas</td>
+                <td>1</td>
+                <td>Portero</td>
+                <td>España</td>
+                <td>1999-2015</td>
+                <td><img src="32-Casillas.png" alt="Iker Casillas" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Francisco Gento</td>
+                <td>11</td>
+                <td>Lateral izquierdo</td>
+                <td>España</td>
+                <td>1953-1971</td>
+                <td><img src="33-Gento.png" alt="Francisco Gento" style="width:160px"></td>
+            </tr>
+            
+            <tr>
+                <td>Sergio Ramos</td>
+                <td>4</td>
+                <td>Defensa central</td>
+                <td>España</td>
+                <td>2005-2021</td>
+                <td><img src="34-Ramos.png" alt="Sergio Ramos" style="width:160px"></td>
+            </tr>
+
+            <tr>
+                <td>Karim Benzema</td>
+                <td>9</td>
+                <td>Delantero centro</td>
+                <td>Francia y Argelia</td>
+                <td>2009-2023</td>
+                <td><img src="35-Benzema.png" alt="Sergio Ramos" style="width:160px"></td>
+            </tr>
+
+        </tbody>
+        
+    </table>
+
+</section>
+
+
+<aside>
+    <h3 class="titulos"; id="estad">Estadisticas historicas del Real Madrid</h3>
+    <p class="estadisticas"><strong>Máximo goleador:</strong> Cristiano Ronaldo con 451 goles</p>
+    <p class="estadisticas"><strong>Máximo asisitidor: </strong> Karim Benzema con 165 asistencias</p>
+    <p class="estadisticas"><strong>Jugador con más titulos obtenidos: </strong> Luka Modrić, habiendo ganado un total de 28 trofeos</p>
+    <p class="estadisticas"><strong>Jugador con más Hat-tricks: </strong> Cristiando Ronaldo con 44 en su paso por el equipo Merengue</p>
+</aside>
+
+
+<section>
+    <ul class="temas-sitio"> 
+        <li><a href="#in"><strong>Volver al inicio del artículo</strong></a></li> 
+    </ul>
+</section>
+
+<footer>
+    <div id="pie">
+        <h6 id="legal-title">Información y Aviso Legal</h6>
+        <p>Samuel Pilataxi - samuelpilatarea@gmail.com - Skolmi - Tecnología - 10mo curso</p>
+        <p>© 2025 Mundo Real - Página de fans del Real Madrid.</p>
+        <p>Proyecto sin fines de lucro. No afiliado al Real Madrid C.F.</p>
+        <p>Imágenes y logotipos son propiedad de sus autores.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
